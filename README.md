@@ -305,6 +305,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -456,6 +457,7 @@
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -771,6 +773,7 @@
 | [0412-fizz-buzz](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/0412-fizz-buzz) |
 | [3360-stone-removal-game](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/3894-traffic-signal-color) |
 ## Graph Theory
 |  |
 | ------- |
