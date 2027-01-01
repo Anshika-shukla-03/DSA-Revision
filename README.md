@@ -782,6 +782,7 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/0797-all-paths-from-source-to-target) |
+| [1791-find-center-of-star-graph](https://github.com/Anshika-shukla-03/DSA-Revision/tree/master/1791-find-center-of-star-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
